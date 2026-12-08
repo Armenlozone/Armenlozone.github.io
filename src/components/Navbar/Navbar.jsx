@@ -3,69 +3,49 @@ import { useState } from "react";
 import "./Navbar.css";
 
 export default function Navbar() {
-  const [menuOpen, setMenuOpen] = useState(false);
+    const [menuOpen, setMenuOpen] = useState(false);
 
-  const closeMenu = () => {
-    setMenuOpen(false);
-  };
+    const closeMenu = () => {
+        setMenuOpen(false);
+    };
 
-  return (
-    <header className="navbar">
+    return (
+        <header className="navbar">
 
-      {/* Site title */}
-      <div className="navbar-title">
-        <Link to="/" onClick={closeMenu}>
-          Armen's HQ
-        </Link>
+            {/* Site title */}
+            <div className="navbar-title">
+                <Link to="/" onClick={closeMenu}>
+                    Armenlozone
+                </Link>
 
-        <p className="navbar-subtitle">
-          Military History, Research and 3D Modelling
-        </p>
-      </div>
+                <p className="navbar-subtitle">
+                    Independent Projects, Research and Archives
+                </p>
+            </div>
 
-      {/* Mobile menu button */}
-      <button
-        className="mobile-menu-button"
-        onClick={() => setMenuOpen(!menuOpen)}
-        aria-label="Toggle navigation menu"
-        aria-expanded={menuOpen}
-      >
-        ☰
-      </button>
+            {/* Mobile menu button */}
+            <button
+                className="mobile-menu-button"
+                onClick={() => setMenuOpen(!menuOpen)}
+                aria-label="Toggle navigation menu"
+                aria-expanded={menuOpen}
+            >
+                ☰
+            </button>
 
-      {/* Navigation */}
-      <nav className={`navbar-links ${menuOpen ? "mobile-open" : ""}`}>
+            {/* Navigation */}
+            <nav className={`navbar-links ${menuOpen ? "mobile-open" : ""}`}>
 
-        <NavLink to="/" onClick={closeMenu}>
-          Home
-        </NavLink>
+                <NavLink to="/" onClick={closeMenu} end>
+                    Home
+                </NavLink>
 
-        <NavLink to="/articles" onClick={closeMenu}>
-          Articles
-        </NavLink>
+                <NavLink to="/about" onClick={closeMenu}>
+                    About
+                </NavLink>
 
-        <NavLink to="/techtrees" onClick={closeMenu}>
-          Tech Trees
-        </NavLink>
+            </nav>
 
-        <NavLink to="/projects" onClick={closeMenu}>
-          Projects & 3D
-        </NavLink>
-
-        <NavLink to="/editors/article" onClick={closeMenu}>
-          Article Editor
-        </NavLink>
-
-        <NavLink to="/editors/techtree" onClick={closeMenu}>
-          Tech Tree Editor
-        </NavLink>
-
-        <NavLink to="/about" onClick={closeMenu}>
-          About
-        </NavLink>
-
-      </nav>
-
-    </header>
-  );
+        </header>
+    );
 }
