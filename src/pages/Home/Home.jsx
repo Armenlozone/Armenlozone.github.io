@@ -1,5 +1,5 @@
 import "./Home.css";
-
+import articleIcon from "../../assets/icons/article.svg";
 export default function Home() {
     return (
         <section className="home-page">
@@ -44,7 +44,7 @@ export default function Home() {
                         className="project-card"
                     >
                         <img
-                            src="/assets/icons/article.svg"
+                            src={articleIcon}
                             alt="Archive"
                         />
 
