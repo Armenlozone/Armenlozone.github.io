@@ -39,17 +39,19 @@ export default function Home() {
                     </a>
 
                     {/* Archive */}
-                    <div className="project-card">
-
+                    <a
+                        href="/archive1/"
+                        className="project-card"
+                    >
                         <img
-                            src="/missing-image.svg"
+                            src="/assets/icons/article.svg"
                             alt="Archive"
                         />
 
                         <div className="project-card-content">
 
                             <span className="project-status">
-                                COMING SOON
+                                ACTIVE PROJECT
                             </span>
 
                             <h3>Archive</h3>
@@ -59,8 +61,12 @@ export default function Home() {
                                 material and references.
                             </p>
 
+                            <span className="project-card-link">
+                                EXPLORE ARCHIVE →
+                            </span>
+
                         </div>
-                    </div>
+                    </a>
 
                 </div>
             </section>
